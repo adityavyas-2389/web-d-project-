@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basic JavaScript Examples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Basic JavaScript Practice</h1>
+
+  <h2>1. localStorage</h2>
+  <input id="name" placeholder="Enter your name">
+  <button onclick="saveName()">Save</button>
+  <button onclick="showName()">Show</button>
+  <button onclick="removeName()">Remove</button>
+  <p id="storageResult"></p>
+
+  <h2>2. sessionStorage</h2>
+  <input id="city" placeholder="Enter your city">
+  <button onclick="saveCity()">Save</button>
+  <button onclick="showCity()">Show</button>
+  <button onclick="removeCity()">Remove</button>
+  <p id="sessionResult"></p>
+
+  <h2>3. Fetch API using Promise</h2>
+  <button onclick="getPost()">Get Data</button>
+  <p id="apiResult"></p>
+
+  <h2>4. Fetch API using async/await</h2>
+  <button onclick="getPostAsync()">Get Data</button>
+  <p id="apiAsyncResult"></p>
+
+  <h2>5. Promise: then() and catch()</h2>
+  <button onclick="promiseExample()">Run Promise</button>
+  <p id="promiseResult"></p>
+
+  <h2>6. try...catch</h2>
+  <button onclick="errorExample()">Check Error</button>
+  <p id="errorResult"></p>
+
+  <h2>7. Dynamic Content</h2>
+  <button onclick="changeText()">Change Text</button>
+  <p id="dynamicText">This is old text.</p>
+
+  <h2>8. setTimeout()</h2>
+  <button onclick="timeoutExample()">Run setTimeout</button>
+  <p id="timeoutResult"></p>
+
+  <h2>9. setInterval()</h2>
+  <button onclick="startInterval()">Start Counter</button>
+  <button onclick="stopInterval()">Stop Counter</button>
+  <p id="intervalResult">Counter: 0</p>
+
+  <h2>10. CSS Animation</h2>
+  <div class="box"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
